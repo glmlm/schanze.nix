@@ -1,7 +1,7 @@
 { pkgs, nixosConfig, ... }:
 
 {
-  targets.genericLinux.enable = !pkgs.stdenv.isDarwin && nixosConfig == null;
+  targets.genericLinux.enable = !pkgs.stdenv.hostPlatform.isDarwin && nixosConfig == null;
 
   imports = [
     ./fcitx5.nix
