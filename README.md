@@ -56,7 +56,7 @@ Depending on your operating system, follow the instructions below to activate th
 
 ```sh
 nix run github:nix-community/home-manager -- switch --flake ~/.config/home-manager -b bak
-sudo $(command -v non-nixos-gpu-setup)
+non-nixos-gpu-setup
 ```
 
 </details>
